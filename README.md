@@ -8,6 +8,9 @@ I build with Python, JavaScript and SQL, and with AI (Claude, including skills a
 
 | Project | What it does |
 |---|---|
+| [Ad Studio](https://github.com/sbmdjordan/ad-studio) | Turns a product description into customer research and ready-to-run Facebook and Instagram ads. |
+| [IG Trend Radar](https://github.com/sbmdjordan/ig-trend-radar) | Weekly report on which Instagram videos are taking off in a niche, and why. |
+| [Content Engine](https://github.com/sbmdjordan/content-engine) | Finds YouTube video ideas that are already working and turns the chosen one into a recording brief. |
 | [Daily Budget](https://github.com/sbmdjordan/daily-budget-app) | Phone app that connects to your bank and shows what you can spend today. |
 | [Cost Tracker](https://github.com/sbmdjordan/cost-tracker) | Tracks spend across software subscriptions and online services, on a page that updates itself daily. |
 | [Engineer Course](https://github.com/sbmdjordan/engineer-course) | Phone app that teaches coding from zero and works with no internet. Runs real Python in the browser. |
