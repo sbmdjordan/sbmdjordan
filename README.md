@@ -8,6 +8,8 @@ I build with Python, JavaScript and SQL, and with AI (Claude, including skills a
 
 | Project | What it does |
 |---|---|
+| [Daily Budget](https://github.com/sbmdjordan/daily-budget-app) | Phone app that connects to your bank and shows what you can spend today. |
+| [Cost Tracker](https://github.com/sbmdjordan/cost-tracker) | Tracks spend across software subscriptions and online services, on a page that updates itself daily. |
 | [Engineer Course](https://github.com/sbmdjordan/engineer-course) | Phone app that teaches coding from zero and works with no internet. Runs real Python in the browser. |
 | [Investment Dashboard](https://github.com/sbmdjordan/investment-dashboard) | Reads seven public market signals and suggests how to split a monthly investment. |
 | [Investing 101](https://github.com/sbmdjordan/investing-101) | Four short interactive lessons that teach a complete beginner how investing works. |
