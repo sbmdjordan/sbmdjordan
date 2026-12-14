@@ -4,6 +4,10 @@ I build the automations and internal tools that teams use every day. I connect t
 
 I build with Python, JavaScript and SQL, and with AI (Claude, including skills and agents) every day.
 
+### Work for a company
+
+[Holiday Rental Automation](https://github.com/sbmdjordan/holiday-rental-automation) covers seven internal tools I built for a US holiday rental pricing company, such as booking alerts, an AI price-change assistant and a Slack knowledge base. Each page shows the job it replaced and the measured result.
+
 ### Start here
 
 | Project | What it does |
